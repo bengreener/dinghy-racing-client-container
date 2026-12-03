@@ -19,6 +19,18 @@
 * {
 	font-family: Helvetica, sans-serif;
 }
+a:link {
+	color: #0096E0;
+}
+a:visited {
+	color: green;
+}
+a:hover {
+	color: #85D6FF;
+}
+a:active {
+	color: #33BBFF;
+}
 html {
 	margin: 0;
 	height: 100%;
@@ -56,6 +68,31 @@ button.selected {
 	height: 100%;
 	display: flex;
 	flex-direction: column;
+}
+.context-menu {
+	cursor:auto;
+	color:#000;
+	background-color:#fff;
+	position:fixed;
+	margin:0;
+	padding:0;
+	z-index:1;
+	overflow:auto
+}
+.context-menu-item {
+	border:none;
+	display:block;
+	padding:8px 16px;
+	overflow:hidden;
+	text-decoration:none;
+	color:inherit;
+	background-color:inherit;
+	text-align:center;
+	cursor:pointer;
+	white-space:nowrap;
+}
+.context-menu-item:hover {
+	background-color: #ddd;
 }
 .cursor-pointer {
 	cursor: pointer;
@@ -95,11 +132,6 @@ button.selected {
     border: 0pt;
     cursor: pointer;
     background-color: #85D6FF;
-}
-.link-primary {
-	color: blue;
-	text-decoration: underline;
-	cursor: auto;
 }
 .scrollable {
 	overflow: auto;
